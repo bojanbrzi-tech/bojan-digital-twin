@@ -1,0 +1,1 @@
+This is a source skeleton for the Bojan Digital Twin Android app. An APK cannot be compiled in this environment, but the project structure can be used in Android Studio/Capacitor or React Native.
